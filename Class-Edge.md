@@ -1,13 +1,13 @@
 ## Class Edge
 This class represent a directional edge(src,dest) in a (directional) weighted graph and operations applicable on it based on edge_data interface.
-** Edge attributes: **
+**Edge attributes:**
 - src;
 - dst;
 - tag;
 - weight;
 - info;
 
-** Edge operations: **
+**Edge operations:**
 - public Edge()-default constructor.
 - public Edge(node_data src,node_data dst ,double weight)- constructor.
 - public int getSrc()- Return the id of the source node of this edge.
@@ -18,11 +18,13 @@ This class represent a directional edge(src,dest) in a (directional) weighted gr
 - public int getTag()- Temporal data (aka color: e,g, white, gray, black) white=1, grey=2, black=3.
 - public void setTag(int t)-  Allow setting the "tag" value for temporal marking an edge.
 
-** Example: **
-~ Edge edge=new Edge(n1,n2,10); ~
+**Example:**
+```java
+Edge edge=new Edge(n1,n2,10);
+```
  
 ## Class DGraph
-This class represent a a directional weighted graph that support a large number of nodes (over 100,000) operations applicable on it based on graph interface.
+This class represents a directional weighted graph that supports a large number of nodes (over 100,000) operations applicable to it based on graph interface.
 Nodes implemented by HashMap (key=node.key value=node_data)
 Edges implemented by HashMap (key=src node key, value= HashMap: key=dst node key, value= edge_data).
 Graph attributes:
