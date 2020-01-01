@@ -1,5 +1,5 @@
 ## Class Edge
-This class represent a directional edge(src,dest) in a (directional) weighted graph and operations applicable on it based on edge_data interface.
+This class represent a directional edge(src,dest) in a (directional) weighted graph and operations applicable on it based on edge_data interface.  
 **Edge attributes:**
 - src;
 - dst;
