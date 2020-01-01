@@ -22,12 +22,3 @@ This class represent a directional edge(src,dest) in a (directional) weighted gr
 ```java
 Edge edge=new Edge(n1,n2,10);
 ```
- 
-## Class DGraph
-This class represents a directional weighted graph that supports a large number of nodes (over 100,000) operations applicable to it based on graph interface.
-Nodes implemented by HashMap (key=node.key value=node_data)
-Edges implemented by HashMap (key=src node key, value= HashMap: key=dst node key, value= edge_data).
-Graph attributes:
-- nodes;
-- edges;
-- change;
