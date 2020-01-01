@@ -1,7 +1,7 @@
 ## Class Graph_Algo
 This class represents the "regular" Graph Theory algorithms.
 
-** Graph_Algo operations: **
+**Graph_Algo operations:**  
 - public void init(graph g)- Init this set of algorithms on the parameter - graph.
 - public graph copy()- deep copy. 
 - init(String file_name) - Load graph from a file, using deserialize.
