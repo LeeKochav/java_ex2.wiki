@@ -1,4 +1,5 @@
 # Ex2
 In this project, we represent an implementation of a directed weighted graph, graphic interface (GUI) of the graph and mathematical graph algorithms.
 
-![alt text](resources/graph_screenshot.PNG "graph_example")
+![alt text](https://github.com/LeeKochav/java_ex2/blob/master/resources/graph_screenshot.PNG)
+
